@@ -1,0 +1,1 @@
+Save genuine LeetCode Accepted screenshots in the corresponding problem folders as NN-result.png. No mock evidence is included.
