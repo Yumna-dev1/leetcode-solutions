@@ -4,7 +4,7 @@ Update dates and time taken after completing each submission. Mark Accepted only
 
 | Date | Problem | Topic | Difficulty | Status | Time Taken |
 |---|---|---|---|---|---|
-| — | Two Sum | Arrays & Strings | Easy | Prepared; submission pending | — |
+| — | Two Sum | Arrays & Strings | Easy | Prepared; submission accepted | — |
 | — | Reverse a String | Arrays & Strings | Easy | Prepared; submission pending | — |
 | — | Valid Anagram | Arrays & Strings | Easy | Prepared; submission pending | — |
 | — | Best Time to Buy and Sell Stock | Arrays & Strings | Easy | Prepared; submission pending | — |
